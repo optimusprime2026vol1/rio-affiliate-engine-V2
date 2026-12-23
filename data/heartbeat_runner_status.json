@@ -1,8 +1,8 @@
 {
-  "started_at_utc": "2026-12-23T15:17:59+00:00",
+  "started_at_utc": "2026-12-23T19:39:43+00:00",
   "event": "schedule",
-  "schedule": "*/5 * * * *",
-  "run_id": "51366677792",
+  "schedule": "30 13 * * *",
+  "run_id": "51421223073",
   "state": "COMPLETED",
-  "finished_at_utc": "2026-12-23T15:18:01+00:00"
+  "finished_at_utc": "2026-12-23T19:39:45+00:00"
 }
